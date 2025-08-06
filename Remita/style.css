@@ -1,0 +1,77 @@
+.main-container{
+    display: flex;
+    background-color: rgb(247, 242, 236);
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: space-between;
+}
+
+.img1{
+    margin-left: 150px;
+}
+
+img{
+    width: 550px;
+    height: 550px;
+}
+
+.text{
+    padding: auto;
+    margin-right: 150px;
+}
+
+h1{
+    margin-top: 50px;
+}
+
+p{
+    margin-top: 70px;
+}
+
+button{
+    font-size: medium;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 50px;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    background-color: rgb(243, 117, 6);
+    cursor: pointer;
+    width: 150px;
+    box-shadow: 3px 5px 5px rgba(0, 0, 0, 0.2);
+
+
+}
+
+.hover:hover{
+    height: 50px;
+    border: none;
+    background-color: rgb(239, 102, 29);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.main-container2{
+    width: 100%;
+    display: flex;
+    background-color: rgb(243, 239, 233);
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 100px;
+    padding: 20px;
+    justify-content: space-between;
+} 
+
+.text2{
+    padding: auto;
+    margin-left: 150px;
+}
+
+.img2{
+    margin-right: 150px;
+}
+
+.hover2:hover{
+ border: none;
+ background-color: rgb(239, 102, 29);
+ box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
